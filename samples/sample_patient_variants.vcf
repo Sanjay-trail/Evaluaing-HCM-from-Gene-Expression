@@ -1,0 +1,8 @@
+##fileformat=VCFv4.2
+##source=HCM-GeneEnv-SampleGenerator
+##INFO=<ID=GENE,Number=1,Type=String,Description="HGNC Gene Symbol">
+##INFO=<ID=CLNSIG,Number=1,Type=String,Description="ClinVar Clinical Significance">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	PATIENT_001
+11	47352957	rs397516037	G	A	99	PASS	GENE=MYBPC3;CLNSIG=Pathogenic	GT	0/1
+1	201334382	rs121964856	C	T	95	PASS	GENE=TNNT2;CLNSIG=Uncertain_significance	GT	0/1
